@@ -1,0 +1,26 @@
+Command: /home/quang/.espressif/python_env/idf6.1_py3.10_env/bin/python /home/quang/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/quang/SmartSecurityEdge/SmartSecurityEdge/build/SmartSecurityEdge.elf /home/quang/SmartSecurityEdge/SmartSecurityEdge/build/bootloader/bootloader.elf -m '/home/quang/.espressif/python_env/idf6.1_py3.10_env/bin/python' '/home/quang/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+[0;33m--- esp-idf-monitor 1.9.0 on /dev/ttyUSB0 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/quang/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2259[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/quang/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0m--- 0x4008462e: [0;33mesp_crosscore_isr[0m[0m at [0;32m/home/quang/esp/esp-idf/components/esp_system/crosscore_int.c[0m[0m:[1;31m74[0m
+[0m--- 0x40083a09: [0;33m_xt_lowint1[0m[0m at [0;32m/home/quang/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1264[0m
+[0m--- 0x400dbb17: [0;33mread_ultra_sensor[0m[0m at [0;32m/home/quang/SmartSecurityEdge/SmartSecurityEdge/main/main.c[0m[0m:[1;31m163[0m
+[0m--- 0x4016f446: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/quang/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x4008462e: [0;33mesp_crosscore_isr[0m[0m at [0;32m/home/quang/esp/esp-idf/components/esp_system/crosscore_int.c[0m[0m:[1;31m74[0m
+[0m--- 0x40083a09: [0;33m_xt_lowint1[0m[0m at [0;32m/home/quang/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1264[0m
+[0m--- 0x400dbb17: [0;33mread_ultra_sensor[0m[0m at [0;32m/home/quang/SmartSecurityEdge/SmartSecurityEdge/main/main.c[0m[0m:[1;31m163[0m
+[0m--- 0x4016f446: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/quang/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x4008462e: [0;33mesp_crosscore_isr[0m[0m at [0;32m/home/quang/esp/esp-idf/components/esp_system/crosscore_int.c[0m[0m:[1;31m74[0m
+[0m--- 0x40083a09: [0;33m_xt_lowint1[0m[0m at [0;32m/home/quang/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1264[0m
+[0m--- 0x400dbb17: [0;33mread_ultra_sensor[0m[0m at [0;32m/home/quang/SmartSecurityEdge/SmartSecurityEdge/main/main.c[0m[0m:[1;31m163[0m
+[0m--- 0x4016f446: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/quang/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x4008462e: [0;33mesp_crosscore_isr[0m[0m at [0;32m/home/quang/esp/esp-idf/components/esp_system/crosscore_int.c[0m[0m:[1;31m74[0m
+[0m--- 0x40083a09: [0;33m_xt_lowint1[0m[0m at [0;32m/home/quang/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1264[0m
+[0m--- 0x400dbb17: [0;33mread_ultra_sensor[0m[0m at [0;32m/home/quang/SmartSecurityEdge/SmartSecurityEdge/main/main.c[0m[0m:[1;31m163[0m
+[0m--- 0x4016f446: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/quang/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x4008462e: [0;33mesp_crosscore_isr[0m[0m at [0;32m/home/quang/esp/esp-idf/components/esp_system/crosscore_int.c[0m[0m:[1;31m74[0m
+[0m--- 0x40083a09: [0;33m_xt_lowint1[0m[0m at [0;32m/home/quang/esp/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m1264[0m
+[0m--- 0x400dbb17: [0;33mread_ultra_sensor[0m[0m at [0;32m/home/quang/SmartSecurityEdge/SmartSecurityEdge/main/main.c[0m[0m:[1;31m163[0m
+[0m--- 0x4016f446: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/quang/esp/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m

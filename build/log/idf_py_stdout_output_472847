@@ -1,0 +1,215 @@
+Command: /home/quang/.espressif/python_env/idf6.1_py3.10_env/bin/python /home/quang/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/quang/SmartSecurityEdge/SmartSecurityEdge/build/SmartSecurityEdge.elf /home/quang/SmartSecurityEdge/SmartSecurityEdge/build/bootloader/bootloader.elf -m '/home/quang/.espressif/python_env/idf6.1_py3.10_env/bin/python' '/home/quang/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+ets Jul 29 2019 �ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15848
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1-dev-4182-g47faecc3e4 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time May  1 2026 20:12:50[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00004000[0m
+[0;32mI (64) boot:  1 otadata          OTA data         01 00 0000d000 00002000[0m
+[0;32mI (71) boot:  2 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (77) boot:  3 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (84) boot:  4 ota_0            OTA app          00 10 00110000 00100000[0m
+[0;32mI (90) boot:  5 ota_1            OTA app          00 11 00210000 00100000[0m
+[0;32mI (97) boot: End of partition table[0m
+[0;32mI (100) boot: Defaulting to factory image[0m
+[0;32mI (104) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=20580h (132480) map[0m
+[0;32mI (158) esp_image: segment 1: paddr=000305a8 vaddr=3ffb0000 size=045f8h ( 17912) load[0m
+[0;32mI (166) esp_image: segment 2: paddr=00034ba8 vaddr=40080000 size=0b470h ( 46192) load[0m
+[0;32mI (185) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a33d8h (668632) map[0m
+[0;32mI (423) esp_image: segment 4: paddr=000e3400 vaddr=4008b470 size=0b4f0h ( 46320) load[0m
+[0;32mI (442) esp_image: segment 5: paddr=000ee8f8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (454) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (454) boot: Disabling RNG early entropy source...[0m
+[0;32mI (464) cpu_start: Multicore app[0m
+[0;32mI (473) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (473) cpu_start: Pro cpu start user code[0m
+[0;32mI (473) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (475) app_init: Application information:[0m
+[0;32mI (479) app_init: Project name:     SmartSecurityEdge[0m
+[0;32mI (483) app_init: App version:      1[0m
+[0;32mI (487) app_init: Compile time:     May  1 2026 20:12:58[0m
+[0;32mI (492) app_init: ELF file SHA256:  1f9e6546d...[0m
+[0;32mI (496) app_init: ESP-IDF:          v6.1-dev-4182-g47faecc3e4[0m
+[0;32mI (502) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (505) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (509) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (513) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (520) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (525) heap_init: At 3FFB9050 len 00026FB0 (155 KiB): DRAM[0m
+[0;32mI (530) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (535) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (541) heap_init: At 40096960 len 000096A0 (37 KiB): IRAM[0m
+[0;33mW (547) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (559) spi_flash: detected chip: generic[0m
+[0;32mI (563) spi_flash: flash io: dio[0m
+[0;33mW (566) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (577) main_task: Started on CPU0[0m
+[0;32mI (587) main_task: Calling app_main()[0m
+Dang khoi tao Wi-Fi...
+[0;32mI (807) wifi:wifi driver task: 3ffc0874, prio:23, stack:6656, core=0[0m
+[0;32mI (807) wifi:wifi firmware version: 45e1b97[0m
+[0;32mI (807) wifi:wifi certification version: v7.0[0m
+[0;32mI (807) wifi:config NVS flash: enabled[0m
+[0;32mI (807) wifi:config nano formatting: disabled[0m
+[0;32mI (817) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (817) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (827) wifi:Init management short buffer num: 32[0m
+[0;32mI (827) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (837) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (837) wifi:Init static rx buffer num: 10[0m
+[0;32mI (837) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (847) wifi_init: rx ba win: 6[0m
+[0;32mI (847) wifi_init: accept mbox: 6[0m
+[0;32mI (847) wifi_init: tcpip mbox: 32[0m
+[0;32mI (857) wifi_init: udp mbox: 6[0m
+[0;32mI (857) wifi_init: tcp mbox: 6[0m
+[0;32mI (857) wifi_init: tcp tx win: 5760[0m
+[0;32mI (867) wifi_init: tcp rx win: 5760[0m
+[0;32mI (867) wifi_init: tcp mss: 1440[0m
+[0;32mI (867) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (867) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (877) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (917) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;33mW (917) phy_init: failed to load RF calibration data (0x1102), falling back to full calibration[0m
+[0;32mI (987) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)[0m
+[0;32mI (1007) wifi:mode : sta (2c:bc:bb:81:02:04)[0m
+[0;32mI (1007) wifi:enable tsf[0m
+Loi khong nhan duoc MPU6050
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+[0;32mI (1017) main_task: Returned from app_main()[0m
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+[0;32mI (2617) wifi:new:<12,0>, old:<1,0>, ap:<255,255>, sta:<12,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (2617) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (2627) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (2637) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (2657) wifi:<ba-add>idx:0 (ifx:0, 24:0b:2a:3c:76:71), tid:5, ssn:0, winSize:64[0m
+[0;32mI (2767) wifi:<ba-add>idx:1 (ifx:0, 24:0b:2a:3c:76:71), tid:0, ssn:1, winSize:64[0m
+[0;32mI (2767) wifi:connected with Quang, aid = 2, channel 12, BW20, bssid = 24:0b:2a:3c:76:71[0m
+[0;32mI (2767) wifi:security: WPA2-PSK, phy: bgn, rssi: -30, cipher(pairwise:0x3, group:0x3), pmf:0[0m
+[0;32mI (2787) wifi:pm start, type: 1[0m
+
+[0;32mI (2787) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (2867) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+[0;32mI (3977) esp_netif_handlers: sta ip: 192.168.1.8, mask: 255.255.255.0, gw: 192.168.1.1[0m
+Da ket noi Wi-Fi! IP: 192.168.1.8
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+[1;31mE (6017) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (6017) task_wdt:  - IDLE1 (CPU 1)[0m
+[1;31mE (6017) task_wdt: Tasks currently running:[0m
+[1;31mE (6017) task_wdt: CPU 0: IDLE0[0m
+[1;31mE (6017) task_wdt: CPU 1: Read Sensor[0m
+[1;31mE (6017) task_wdt: Print CPU 1 backtrace[0m
+
+
+Backtrace: 0x4008462E:0x3FFB2800 0x40083A09:0x3FFB2820 0x400DBB17:0x3FFC99C0 0x4016F446:0x3FFC99F0
+
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00
+Accel: 0.00, 0.00, 0.00 | Gyro: 0.00, 0.00, 0.00

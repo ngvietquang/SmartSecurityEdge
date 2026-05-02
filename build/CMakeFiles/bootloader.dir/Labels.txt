@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/quang/SmartSecurityEdge/SmartSecurityEdge/build/CMakeFiles/bootloader
+/home/quang/SmartSecurityEdge/SmartSecurityEdge/build/CMakeFiles/bootloader.rule
+/home/quang/SmartSecurityEdge/SmartSecurityEdge/build/CMakeFiles/bootloader-complete.rule
+/home/quang/SmartSecurityEdge/SmartSecurityEdge/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/quang/SmartSecurityEdge/SmartSecurityEdge/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/quang/SmartSecurityEdge/SmartSecurityEdge/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/quang/SmartSecurityEdge/SmartSecurityEdge/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/quang/SmartSecurityEdge/SmartSecurityEdge/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/quang/SmartSecurityEdge/SmartSecurityEdge/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/quang/SmartSecurityEdge/SmartSecurityEdge/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

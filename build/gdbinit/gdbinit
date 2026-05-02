@@ -1,0 +1,2 @@
+source /home/quang/SmartSecurityEdge/SmartSecurityEdge/build/gdbinit/symbols
+source /home/quang/SmartSecurityEdge/SmartSecurityEdge/build/gdbinit/connect
